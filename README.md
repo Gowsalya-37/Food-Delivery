@@ -35,8 +35,4 @@ The Food Delivery Website is a web-based application that allows users to browse
 ## 🎯 Project Objective
 To make online food ordering simple, convenient, and accessible through a user-friendly web application.
 
-## 👩‍💻 Author
-Your Name
 
-## 📄 License
-This project is created for learning and educational purposes.
