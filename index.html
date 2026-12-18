@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Express</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            FoodExpress
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#menu">Menu</a></li>
+
+            <li><a href="#offers">Offers</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <div class="cart">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span id="cart-count">0</span>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+
+        <h1>Fresh Food Delivered To Your Door</h1>
+
+        <p>
+            Order delicious meals from your favourite restaurants in just
+            a few clicks.
+        </p>
+
+        <button class="btn">
+            Order Now
+        </button>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800"
+            alt="Food">
+
+    </div>
+
+</section>
+
+
+
+<section class="search-section">
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search Your Favourite Food...">
+
+</section>
+
+
+
+<section class="menu" id="menu">
+
+<h2>Popular Foods</h2>
+
+<div class="food-container">
+
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+
+<h3>Cheese Burger</h3>
+
+<p>$8.99</p>
+
+<button onclick="addToCart()">
+Add To Cart
+</button>
+
+</div>
+
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+
+<h3>Pizza</h3>
+
+<p>$12.50</p>
+
+<button onclick="addToCart()">
+Add To Cart
+</button>
+
+</div>
+
+
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=500">
+
+<h3>Biryani</h3>
+
+<p>$10.99</p>
+
+<button onclick="addToCart()">
+Add To Cart
+</button>
+
+</div>
+
+
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1628294895950-9805252327bc?w=500">
+
+<h3>French Fries</h3>
+
+<p>$5.99</p>
+
+<button onclick="addToCart()">
+Add To Cart
+</button>
+
+</div>
+
+
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500">
+
+<h3>Veg Pizza</h3>
+
+<p>$11.99</p>
+
+<button onclick="addToCart()">
+Add To Cart
+</button>
+
+</div>
+
+
+
+<div class="food-card">
+
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500">
+
+<h3>Chicken Salad</h3>
+
+<p>$7.50</p>
+
+<button onclick="addToCart()">
+Add To Cart
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="offers" id="offers">
+
+<h2>Today's Special Offers</h2>
+
+<div class="offer-box">
+
+<div class="offer">
+
+<h3>30% OFF</h3>
+
+<p>On First Order</p>
+
+</div>
+
+<div class="offer">
+
+<h3>Free Delivery</h3>
+
+<p>Above $20 Purchase</p>
+
+</div>
+
+<div class="offer">
+
+<h3>Buy 1 Get 1</h3>
+
+<p>Selected Pizzas</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="about" id="about">
+
+<h2>About Us</h2>
+
+<p>
+
+FoodExpress is one of the fastest food delivery services.
+
+Fresh food, quick delivery and affordable prices.
+
+We deliver happiness to your doorstep.
+
+</p>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+placeholder="Your Email"
+required>
+
+<textarea
+placeholder="Message"></textarea>
+
+<button>
+
+Send Message
+
+</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+<h3>FoodExpress</h3>
+
+<p>
+
+Fast Delivery | Fresh Food | Best Taste
+
+</p>
+
+<div class="social">
+
+<i class="fab fa-facebook"></i>
+
+<i class="fab fa-instagram"></i>
+
+<i class="fab fa-twitter"></i>
+
+<i class="fab fa-youtube"></i>
+
+</div>
+
+<p>
+
+© 2026 FoodExpress. All Rights Reserved.
+
+</p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
